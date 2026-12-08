@@ -1,0 +1,30 @@
+name = "morley-tetrahedron"
+defaultTargets = ["OMAStatements", "OMAReductions", "MorleyTetrahedron", "Audit"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+# The upstream statement ends in `sorry` by design, so it is built without the strict warning flag.
+[[lean_lib]]
+name = "OMAStatements"
+globs = ["OMAStatements.+"]
+
+[[lean_lib]]
+name = "OMAReductions"
+globs = ["OMAReductions.+"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "MorleyTetrahedron"
+globs = ["MorleyTetrahedron.+"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "Audit"
+globs = ["Audit.+"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
+moreLeanArgs = ["-DwarningAsError=true"]

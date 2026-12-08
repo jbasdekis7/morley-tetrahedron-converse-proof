@@ -1,0 +1,72 @@
+{
+  "root_subset": "all",
+  "roots": 12496,
+  "nodes": 143698,
+  "leaves": 78097,
+  "tree_sha256": "fc3519a5b4d43c6d3f25cde24b7fa26164e6717e98d0f58ba616950fe23908c4",
+  "hints_sha256": "1f859d2accc90c30ca1bd13c48a9c4a3f73afd40ce24ca4f610e81ef643fa73b",
+  "rectangles_sha256": "4cb17853b26a4738e04ebfd8081be9e46c64fbf2f95d614c277bce7385df35e8",
+  "inputs": [
+    {
+      "tag": "light",
+      "tree": "d7d0d047019ab6527ac0c518d6b0ec11909396e46d98c86ab7c954fbe45a50fd",
+      "hints": "d8e2125f884cbc1ffd96760e2deaaf4cae218a45ecaea35ac15b277f1be40187",
+      "rectangles": "d36cb7f4dd5840df1adb329b27fde79f5fab3481d60b25e2c9562d892626c5c5"
+    },
+    {
+      "tag": "balanced",
+      "tree": "5285f2fc525627fa8f53b0811cc0c84816103bc3d0ad5db75dbe3445fcf8f0f5",
+      "hints": "6b69d2568cb4cb086bde51f8dd3e62ac2a26be3a158d5071177e768aac6b3fc2",
+      "rectangles": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "rebuilt",
+      "tree": "abdf34a070b835b6e77b981ae971966ac4e8c0b2a681663d7b4f7cd9a28b385f",
+      "hints": "af13905b82ddfa2402172d250ed6bd20c2710e2cbc77ac70ab808e5e9308696a",
+      "rectangles": "6ee7189f3557540f37a0e09e43111f12410c00615d2520bd6db084844006178f"
+    }
+  ],
+  "guided_source_sha256": "68b74c9bad12ad70558ab04920dba6f02127547aff006f6ae6b77d33b8ad02e6",
+  "xz_bytes": {
+    "tree": 50832,
+    "hints": 236952,
+    "rectangles": 1244
+  },
+  "full": {
+    "ordinary": 15385,
+    "leaves": 78097,
+    "terms": 148292,
+    "tensors": 2434,
+    "rows": 4787,
+    "rectangles": 2427,
+    "dual": 7887,
+    "distance": 2851,
+    "inherited": 1153,
+    "mixed": 50116,
+    "polynomial": 1858
+  },
+  "remaining": {
+    "ordinary": 6055,
+    "leaves": 68102,
+    "terms": 148235,
+    "tensors": 2418,
+    "rows": 4749,
+    "rectangles": 2408,
+    "mixed": 50090,
+    "distance": 2691,
+    "inherited": 1149,
+    "dual": 7409,
+    "polynomial": 1857
+  },
+  "remaining_key_basis_sha256": "189f11977ebad10895624a91084c68a73788ab4428f42dfcc812bccc87049f83",
+  "whole_root_score": [
+    244222,
+    2325,
+    1198,
+    80903
+  ],
+  "improved_starts": {
+    "all": 467,
+    "remaining": 467
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "title": "The converse problem for regular Morley tetrahedra: a computer-assisted proof of Tran's Conjecture 8.5",
+  "upload_type": "software",
+  "description": "<p>A computer-assisted proof of Conjecture 8.5 of Quang Hung Tran (arXiv:2609.06553v3), the Gram-matrix form of his four-cross-edge conjecture for tetrahedra whose Morley tetrahedron is regular: under the regular Morley condition, the four cross entries of the 4 x 4 face matrix are equal for some relabelling of the faces.</p><p>The reduction from Tran's hypotheses to finitely many box-exclusion conditions over 12,496 canonical cells is formalized in Lean 4.33.1 with only the standard axioms. The finite part is covered completely by two certificates in exact integer interval arithmetic, a secant cover of 2,711,301 nodes and an independent stored certificate of 143,698 nodes, each replayed by two checkers. The Lean kernel additionally verifies 10,356 of the 12,496 canonical cells. One command, <code>python verify.py</code>, reproduces the integer replays and checks.</p>",
+  "creators": [
+    {
+      "name": "Basdekis, James"
+    }
+  ],
+  "license": "Apache-2.0",
+  "version": "1.0.0",
+  "keywords": [
+    "Morley tetrahedron",
+    "discrete geometry",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "Lean 4"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2609.06553",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "https://github.com/jbasdekis7/morley-tetrahedron-converse-proof",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
