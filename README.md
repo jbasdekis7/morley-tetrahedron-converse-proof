@@ -1,5 +1,7 @@
 # The converse problem for regular Morley tetrahedra: a computer-assisted proof of Tran's Conjecture 8.5
 
+[![DOI 10.6084/m9.figshare.35258791](https://img.shields.io/badge/DOI-10.6084%2Fm9.figshare.35258791-0969da)](https://doi.org/10.6084/m9.figshare.35258791)
+
 Morley's theorem says that the angle trisectors of any triangle meet in an equilateral triangle. A
 three-dimensional analogue trisects the six dihedral angles of a tetrahedron and obtains a *Morley
 tetrahedron*. Quang Hung Tran studied the converse question: **if the Morley tetrahedron is regular, what
@@ -137,4 +139,14 @@ from the stored receipt.
 - The compiler and library are the work of the **Lean** and **Mathlib** communities.
 
 Full credits and licence terms are in [NOTICE.md](NOTICE.md). The repository is licensed under the
-[Apache License 2.0](LICENSE). To cite it, see [CITATION.cff](CITATION.cff).
+[Apache License 2.0](LICENSE).
+
+## How to cite
+
+Release v1.0.0 is archived on Figshare with a permanent DOI.
+
+> Basdekis, James (2026). *The converse problem for regular Morley tetrahedra: a computer-assisted proof of
+> Tran's Conjecture 8.5* (v1.0.0). figshare. Software. https://doi.org/10.6084/m9.figshare.35258791
+
+Machine-readable metadata is in [CITATION.cff](CITATION.cff). Please also cite Tran's paper,
+[arXiv:2609.06553](https://arxiv.org/abs/2609.06553), which poses the conjecture.

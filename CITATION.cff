@@ -15,6 +15,8 @@ authors:
   - family-names: Basdekis
     given-names: James
     alias: jbasdekis7
+doi: "10.6084/m9.figshare.35258791"
+url: "https://doi.org/10.6084/m9.figshare.35258791"
 repository-code: "https://github.com/jbasdekis7/morley-tetrahedron-converse-proof"
 license: Apache-2.0
 version: "1.0.0"
